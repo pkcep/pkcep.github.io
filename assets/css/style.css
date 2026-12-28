@@ -209,7 +209,7 @@ a:hover {
     text-decoration: none;
 }
 
-/* Program schedule */
+/* Program schedule 1 
 .program-schedule {
     margin: 2rem 0;
 }
@@ -238,6 +238,140 @@ a:hover {
 .program-schedule strong {
     color: var(--color1);
 }
+*/
+
+
+/* Program Schedule 2 */
+.program-schedule {
+  --sched-accent: #147a43;
+  --sched-bg: #eef7ef;
+  --sched-text: #24343d;
+  --sched-muted: #5a6970;
+  max-width: 960px;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.schedule-heading {
+  text-align: center;
+  color: var(--sched-accent);
+  font-size: 1.75rem;
+  font-weight: 700;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #2b7a78;
+  margin: 0 0 1.5rem;
+}
+
+.schedule-day {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 1.15rem;
+  color: var(--sched-text);
+}
+
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.schedule-item {
+  background: var(--sched-bg);
+  border-left: 5px solid var(--sched-accent);
+  border-radius: 0 8px 8px 0;
+  padding: 0.9rem 1.25rem;
+}
+
+/* Breaks & Lunch (soft amber/cream)
+.schedule-item.schedule-break {
+  --sched-accent: #b45309;
+  --sched-bg: #fef3c7;
+}
+*/
+
+/* Breaks & lunch: muted slate, lower contrast than the green cards */
+.schedule-item.schedule-break {
+  --sched-accent: #64748b;
+  --sched-bg: #f4f6f8;
+}
+
+/* Optional: Arrival / Welcome (soft slate/grey) */
+.schedule-item.schedule-admin {
+  --sched-accent: #475569;
+  --sched-bg: #f1f5f9;
+}
+
+
+.schedule-main {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.schedule-time {
+  flex: 0 0 6.5rem;
+  color: var(--sched-accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.schedule-details {
+  flex: 1 1 20rem;
+  color: var(--sched-text);
+}
+
+.schedule-speaker {
+  font-weight: 600;
+}
+
+.schedule-sep {
+  margin: 0 0.35rem;
+  color: var(--sched-muted);
+}
+
+.schedule-topic {
+  font-style: italic;
+  color: var(--sched-muted);
+}
+
+.schedule-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.45rem;
+  padding-left: 7.75rem; /* aligns with speaker text on desktop */
+  font-size: 0.92rem;
+}
+
+.schedule-link {
+  color: #1f6f5c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.schedule-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .schedule-main {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .schedule-time {
+    flex: none;
+  }
+
+  .schedule-actions {
+    padding-left: 0;
+  }
+}
+
+
+
 
 /* Committee grid */
 .committee-grid {
