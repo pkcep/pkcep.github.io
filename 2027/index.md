@@ -200,7 +200,7 @@ All times PKT (UTC+5).
 
 ## Registration
 
-Please visit [this link](https://forms.gle/pFCcAbb7wmFXJkBE7) to register for attending the conference. The conference will run in a full hybrid mode, so you can choose to attend physically or virtually.
+Please visit [this link](https://forms.gle/pFCcAbb7wmFXJkBE7) to register for the conference. The conference will run in a hybrid mode, so you can choose to attend physically or online.
 
 There is no registration fees.
 
