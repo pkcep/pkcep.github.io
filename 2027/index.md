@@ -123,7 +123,7 @@ All times PKT (UTC+5).
       <div class="schedule-main">
         <span class="schedule-time">10:15-10:45</span>
         <div class="schedule-details">
-          <span class="schedule-speaker">Presentation by Working Group #2</span>
+          <span class="schedule-speaker">Working Group #2</span>
           <span class="schedule-sep">-</span>
           <em class="schedule-topic">Pre-University Computing Education in Pakistan: Curriculum and Pedagogy in the Age of AI</em>
         </div>
@@ -151,9 +151,9 @@ All times PKT (UTC+5).
       <div class="schedule-main">
         <span class="schedule-time">11:30-12:00</span>
         <div class="schedule-details">
-          <span class="schedule-speaker">Presentation by Working Group #1</span>
+          <span class="schedule-speaker">Working Group #1</span>
           <span class="schedule-sep">-</span>
-          <em class="schedule-topic">Generative AI and Computing Higher Education in Pakistan: Challenges, Opportunities, and Risks</em>
+          <em class="schedule-topic">Gen AI and Computing Higher Education in Pakistan: Challenges, Opportunities, and Risks</em>
         </div>
       </div>
     </li>
@@ -187,7 +187,7 @@ All times PKT (UTC+5).
       <div class="schedule-main">
         <span class="schedule-time">14:30-16:00</span>
         <div class="schedule-details">
-          <span class="schedule-speaker">Tutorial: Scholarly Learning & Teaching (SoTL) and Computing Eduction Research</span>
+          <span class="schedule-speaker">Tutorial: Scholarly Learning & Teaching (SoTL) and Computing Education Research</span>
         </div>
       </div>
     </li>
