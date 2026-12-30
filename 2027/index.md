@@ -12,7 +12,7 @@ year: 2027
 
 # PkCEP 2027 - Computing Education Practice in Pakistan
 
-Welcome to the 2nd Annual Conference on Computing Education Practice in Pakistan, which will be held on **8th January 2027** *(tentative)*.
+Welcome to the 2nd Annual Conference on Computing Education Practice in Pakistan, which will be held on **8th January 2027**.
 
 {% include about-conf-series-text.md %}
 
@@ -141,7 +141,7 @@ All times PKT (UTC+5).
       <div class="schedule-main">
         <span class="schedule-time">11:00-11:30</span>
         <div class="schedule-details">
-          <span class="schedule-speaker">Invited speaker #2: Dr Umar Suleman</span>
+          <span class="schedule-speaker">Invited speaker #2: TBC</span>
           <span class="schedule-sep">-</span>
           <em class="schedule-topic">TBC</em>
         </div>
