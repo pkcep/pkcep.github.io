@@ -128,6 +128,9 @@ All times PKT (UTC+5).
           <em class="schedule-topic">Pre-University Computing Education in Pakistan: Curriculum and Pedagogy in the Age of AI</em>
         </div>
       </div>
+      <div class="schedule-actions">
+      <a href="{{ '/2027/working-groups/#WG2' | relative_url }}" class="schedule-link">More details here</a>
+      </div>
     </li>
     <li class="schedule-item schedule-break">
       <div class="schedule-main">
@@ -156,6 +159,10 @@ All times PKT (UTC+5).
           <em class="schedule-topic">Gen AI and Computing Higher Education in Pakistan: Challenges, Opportunities, and Risks</em>
         </div>
       </div>
+      <div class="schedule-actions">
+      <a href="{{ '/2027/working-groups/#WG1' | relative_url }}" class="schedule-link">More details here</a>
+      </div>
+
     </li>
     <li class="schedule-item">
       <div class="schedule-main">

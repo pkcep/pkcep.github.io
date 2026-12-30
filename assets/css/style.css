@@ -303,13 +303,31 @@ a:hover {
   --sched-bg: #f1f5f9;
 }
 
-
+/*
 .schedule-main {
   display: flex;
   align-items: baseline;
   gap: 1.25rem;
   flex-wrap: wrap;
 }
+*/
+
+.schedule-main {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  flex-wrap: nowrap; /* keeps time and text on the same row on desktop */
+}
+
+
+/*
+.schedule-time {
+  flex: 0 0 6.5rem;
+  color: var(--sched-accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+*/
 
 .schedule-time {
   flex: 0 0 6.5rem;
@@ -318,12 +336,15 @@ a:hover {
   font-variant-numeric: tabular-nums;
 }
 
+
 .schedule-details {
   /*flex: 1 1 20rem;*/
-  flex: none; /* fixes the tall empty box on mobile */
-  }
+  /* flex: none; /* fixes the tall empty box on mobile */
+  flex: 1 1 0; /* lets the text take remaining width and wrap internally */
+  min-width: 0;
   color: var(--sched-text);
 }
+
 
 .schedule-speaker {
   font-weight: 600;
@@ -347,6 +368,14 @@ a:hover {
   font-size: 0.92rem;
 }
 
+.schedule-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.45rem;
+  padding-left: 7.75rem; /* 6.5rem time + 1.25rem gap */
+  font-size: 0.92rem;
+}
+
 .schedule-link {
   color: #1f6f5c;
   text-decoration: none;
@@ -357,6 +386,7 @@ a:hover {
   text-decoration: underline;
 }
 
+/*
 @media (max-width: 640px) {
   .schedule-main {
     flex-direction: column;
@@ -371,7 +401,23 @@ a:hover {
     padding-left: 0;
   }
 }
+*/
 
+@media (max-width: 640px) {
+  .schedule-main {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .schedule-time,
+  .schedule-details {
+    flex: none;
+  }
+
+  .schedule-actions {
+    padding-left: 0;
+  }
+}
 
 
 
